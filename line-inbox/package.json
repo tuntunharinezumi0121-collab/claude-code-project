@@ -1,0 +1,7 @@
+{
+  "name": "line-inbox",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node test/test.mjs && node test/test-sakae.mjs" },
+  "devDependencies": { "miniflare": "^4" }
+}
